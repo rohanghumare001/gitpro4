@@ -1,0 +1,27 @@
+[33mcommit 9cc720a9a43caed56249b296c8a3dcc3a39ff7f3[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Ghumre <rohan003@gmail.com>
+Date:   Sun Jul 5 07:50:45 2026 +0530
+
+    Commit 1
+
+[33mcommit f751d2bdccb7483b2249218fc3fc93967a9270ba[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/b1[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mb1[m[33m)[m
+Author: Ghumre <rohan003@gmail.com>
+Date:   Mon May 25 09:03:07 2026 +0530
+
+    Revert "Commit 02"
+    
+    This reverts commit aab392c7e02d21167652ad16e9016f0ad7b85af8.
+    
+    cccdmsm MSPmapc SKMCAONONDA CADD
+
+[33mcommit aab392c7e02d21167652ad16e9016f0ad7b85af8[m
+Author: Ghumre <rohan003@gmail.com>
+Date:   Mon May 25 08:54:28 2026 +0530
+
+    Commit 02
+
+[33mcommit 9fdd19c77d2cf6338000e0d0bfacb4c24fae7a61[m
+Author: Ghumre <rohan003@gmail.com>
+Date:   Mon May 25 08:51:10 2026 +0530
+
+    Commit-1
